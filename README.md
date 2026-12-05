@@ -44,7 +44,7 @@ above. Compare the IPFS CID in `BEACON.md` against the pinned content.
 ## Placement
 
 - GitHub (public): `https://github.com/pashamango/constitution`
-- IPFS: see `BEACON.md` for the CID (Pinata pin).
+- IPFS: see `BEACON.md` for the CID (pinned on Darwin Kubo; Pinata blocked — plan limits).
 - GitLab mirror: `https://gitlab.com/minutta1/constitution`
 - Darwin staging holds the master copy of all GitHub representation.
 
